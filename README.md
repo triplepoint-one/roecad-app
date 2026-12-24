@@ -17,7 +17,7 @@ I'm a Mac person, so it's made for the Mac first. The iPhone and the watch came 
 
 Here's a demonstration of its salient features, in 2 minutes and without a sound. Press play:
 
-https://github.com/user-attachments/assets/THE-FILM
+https://github.com/user-attachments/assets/2c37495e-685e-4aaf-9fc7-10abdbf61e66
 
 <p align="center">
   <picture>
