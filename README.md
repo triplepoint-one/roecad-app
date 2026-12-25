@@ -77,6 +77,17 @@ All of them on a MacBook Pro with M5 Pro and macOS 27.3, on 23 December 2026, un
 | Tip of a steel beam, 100 x 10 x 10 mm, with 100 N on it | 0.2001 mm | 22,586 elements in CalculiX. The textbooks say 0.2000 without shear and 0.2015 with it |
 | A 40 H7/g6 fit, steel 316 around Inconel 718 | 9 to 50 µm loose at 20 °C, 12.5 µm too tight to 28.4 µm loose at 90 K | ISO 286 and the expansion data of NIST, whose curves alone are good to about 6 µm here |
 
+## Tested on
+
+The copy I work with every day has run on these. The copy meant for others has met the Mac so far, and simulators for the rest.
+
+| Device | System | What ran there |
+|---|---|---|
+| MacBook Pro with M5 Pro | macOS 27.3 | All the work on the models |
+| iPhone Air | iOS 27.2.1 | Fetching models from the Mac, cutting them open, standing them in the room |
+| Apple Watch Ultra 3 | watchOS 27.2.1 | Turning the crown to move the cut |
+| Samsung Galaxy Z Fold8 | Android 17, One UI 9 | The same as the iPhone, on both of its screens |
+
 ## What it can't do
 
 1. It doesn't model for you. That still happens in Fusion, and Autodesk is rather good at it.
