@@ -82,11 +82,11 @@ All of them on a MacBook Pro with M5 Pro and macOS 27.3, on 23 December 2026, un
 3. The drawing check reads sizes. It doesn't read tolerance frames yet. PDFs that come straight out of Fusion hold no text it could read, so for those it asks Fusion.
 4. The tap test stops being useful at about 350 Hz, and the weight of the watch pulls a light part's notes down.
 5. The phone and watch apps aren't in the App Store.
-6. No Windows, no Android, no Intel Macs. Slicing knows exactly one printer, a Bambu Lab X2D.
+6. No Windows and no Intel Macs. There's an app for Android by now, and it has met exactly one real phone. Slicing knows exactly one printer, a Bambu Lab X2D.
 
 ## What leaves your computer
 
-Nothing, unless you ask. All its checks pass with the internet blocked. Models you send to the iPhone travel through your iCloud Drive, your AI companion sees the answers it asks for, such as file names, sizes and findings, and if you connect Autodesk's cloud, RoeCAD talks to Autodesk with your sign-in.
+Nothing, unless you ask. All its checks pass with the internet blocked. A phone you've paired gets its models straight from your Mac, over your Wi-Fi, or through Tailscale if you switch that on. An iPhone that isn't paired gets them through your iCloud Drive. Your AI companion sees the answers it asks for, such as file names, sizes and findings, and if you connect Autodesk's cloud, RoeCAD talks to Autodesk with your sign-in.
 
 ## How it's made
 
