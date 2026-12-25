@@ -9,11 +9,11 @@ I got tired of opening a whole CAD program to answer one small question. RoeCAD 
 
 It works through a standalone desktop interface, along with your favourite AI companions.
 
-I'm a Mac person, so it's made for the Mac first. The iPhone and the watch came along for the fun parts.
+I'm a Mac person, so it's made for the Mac first. The phones and the watch came along for the fun parts.
 
 | Can I have it? | Made for | Tested |
 |---|---|---|
-| Not yet. This page shows what it does. There's nothing to download, and the source stays with me | A Mac with Apple silicon. Fusion, an iPhone and an Apple Watch are optional | On one Mac. The iPhone, watch and Fusion parts of the copy meant for others are bench only, or not tested yet |
+| Not yet. This page shows what it does. There's nothing to download, and the source stays with me | A Mac with Apple silicon. Fusion, a phone and an Apple Watch are optional | On one Mac. The phone, watch and Fusion parts of the copy meant for others are bench only, or not tested yet |
 
 Here's a demonstration of its salient features, in 2 minutes and without a sound. Press play:
 
@@ -29,9 +29,11 @@ https://github.com/user-attachments/assets/2c37495e-685e-4aaf-9fc7-10abdbf61e66
 
 ## What it does
 
-**Stand the part in your room at full size,** through an iPhone. Slice it open, pull it apart, measure it.
+**Stand the part in your room at full size,** through an iPhone or an Android phone. Slice it open, pull it apart, measure it.
 
 **Turn the crown on an Apple Watch** and the cut moves through the model, with a click on your wrist for every part it meets.
+
+**Every model on the Mac, from the sofa.** Pair a phone with a code on the screen and six digits, and it can look through your folders. Tap a model, and the Mac gets it ready. This is off until you switch it on.
 
 **It checks a drawing against the model,** dimension by dimension, and points at the one that's out of date.
 
@@ -78,19 +80,19 @@ All of them on a MacBook Pro with M5 Pro and macOS 27.3, on 23 December 2026, un
 ## What it can't do
 
 1. It doesn't model for you. That still happens in Fusion, and Autodesk is rather good at it.
-2. The copy meant for others is new. Its iPhone and watch apps have only run in Apple's simulators, which have no room to stand a part in and nothing to tap. Its Fusion link has only met a stand-in. Four of the add-in's six buttons have run inside Fusion, started by a script. Its line to Autodesk's cloud hasn't been tried yet. The copy I work with every day, which it was made from, has met most of the real things. Neither of them has met a real 3D scan yet, only made-up ones.
+2. The copy meant for others is new. Its iPhone and watch apps have only run in Apple's simulators, which have no room to stand a part in and nothing to tap. Its Android app has only run in Google's emulator, made up as a phone that folds. Its Fusion link has only met a stand-in. Four of the add-in's six buttons have run inside Fusion, started by a script. Its line to Autodesk's cloud hasn't been tried yet. The copy I work with every day, which it was made from, has met most of the real things. Neither of them has met a real 3D scan yet, only made-up ones.
 3. The drawing check reads sizes. It doesn't read tolerance frames yet. PDFs that come straight out of Fusion hold no text it could read, so for those it asks Fusion.
 4. The tap test stops being useful at about 350 Hz, and the weight of the watch pulls a light part's notes down.
-5. The phone and watch apps aren't in the App Store.
+5. The phone and watch apps aren't in any store.
 6. No Windows and no Intel Macs. There's an app for Android by now, and it has met exactly one real phone. Slicing knows exactly one printer, a Bambu Lab X2D.
 
 ## What leaves your computer
 
-Nothing, unless you ask. All its checks pass with the internet blocked. A phone you've paired gets its models straight from your Mac, over your Wi-Fi, or through Tailscale if you switch that on. An iPhone that isn't paired gets them through your iCloud Drive. Your AI companion sees the answers it asks for, such as file names, sizes and findings, and if you connect Autodesk's cloud, RoeCAD talks to Autodesk with your sign-in.
+Nothing, unless you ask. All its checks pass with the internet blocked. A phone you've paired gets its models straight from your Mac, over your Wi-Fi, or through Tailscale if you switch that on. An iPhone that isn't paired gets them through your iCloud Drive. If you set up messages for an Android phone, Google passes on that something new is there, and never the name of a model. Your AI companion sees the answers it asks for, such as file names, sizes and findings, and if you connect Autodesk's cloud, RoeCAD talks to Autodesk with your sign-in.
 
 ## How it's made
 
-A small Python program with nothing to install talks to your AI companion and hands the geometry to OpenCASCADE, which runs as a separate program. The Mac app shows one HTML page with three.js, and the iPhone and watch apps are written in Swift.
+A small Python program with nothing to install talks to your AI companion and hands the geometry to OpenCASCADE, which runs as a separate program. The Mac app shows one HTML page with three.js, the iPhone and watch apps are written in Swift, and the Android app in Kotlin.
 
 Made by Rohan Vimal at [Triple Point](https://triplepoint.one). The code was developed with Claude. Only one of us can walk around the part, though.
 
@@ -117,6 +119,7 @@ RoeCAD is a thin layer on top of a lot of good work by other people. None of the
 | [Bambu Lab](https://github.com/bambulab/BambuStudio), Prusa Research, Alessandro Ranellucci and the RepRap community | Bambu Studio, which slices the prints, and PrusaSlicer and Slic3r, which it grew out of |
 | [Autodesk](https://www.autodesk.com) | Fusion, the CAD program next door |
 | [Apple](https://developer.apple.com) | RealityKit, which stands the part in the room, and SwiftUI for everything round it |
+| Google's [Filament](https://github.com/google/filament), [ARCore](https://github.com/google-ar/arcore-android-sdk) and [Android](https://developer.android.com/compose) teams, [JetBrains](https://github.com/JetBrains/kotlin), Sean Owen ([@srowen](https://github.com/srowen)) and Jesse Wilson ([@swankjesse](https://github.com/swankjesse)) | The Android app: Filament draws the part, ARCore finds the floor, Jetpack Compose and Kotlin do the rest, ZXing reads the code, and OkHttp fetches the model |
 | [NIST](https://trc.nist.gov/cryogenics/materials/materialproperties.htm) | The curves that say how much a metal shrinks in the cold |
 | The [Blender](https://www.blender.org) community | Files for the viewer that's built into the iPhone, and the kitchen in the demonstration |
 | The [Python](https://www.python.org) community | Most of RoeCAD is written in it |
@@ -127,6 +130,6 @@ RoeCAD is a thin layer on top of a lot of good work by other people. None of the
 
 Made by Triple Point. Not affiliated with, endorsed by or sponsored by the companies named here. The names and logos of the Roe tools and Triple Point belong to Triple Point.
 
-Autodesk, the Autodesk logo and Autodesk Fusion are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries. Apple, Apple Watch, iPhone, Mac, MacBook Pro and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions. MATLAB and Simulink are registered trademarks of The MathWorks, Inc. See mathworks.com/trademarks for a list of additional trademarks. Claude is a trademark of Anthropic, PBC. Windows is a trademark of the Microsoft group of companies. All other names belong to their owners.
+Autodesk, the Autodesk logo and Autodesk Fusion are registered trademarks or trademarks of Autodesk, Inc., and/or its subsidiaries and/or affiliates in the USA and/or other countries. Apple, Apple Watch, iPhone, Mac, MacBook Pro and macOS are trademarks of Apple Inc., registered in the U.S. and other countries and regions. MATLAB and Simulink are registered trademarks of The MathWorks, Inc. See mathworks.com/trademarks for a list of additional trademarks. Claude is a trademark of Anthropic, PBC. Windows is a trademark of the Microsoft group of companies. Android is a trademark of Google LLC. All other names belong to their owners.
 
 All rights reserved, see the [licence](LICENSE).
